@@ -9,7 +9,6 @@ const QUICK = [
   { label: 'Flower Decor',    href: '#flower-decoration' },
   { label: 'Services',        href: '#services' },
   { label: 'Gallery',         href: '#gallery' },
-  { label: 'Our Team',        href: '#team' },
   { label: 'Testimonials',    href: '#testimonials' },
   { label: 'Contact',         href: '#contact' },
 ]

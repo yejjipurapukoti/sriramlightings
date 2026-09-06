@@ -14,7 +14,6 @@ const FiberWorks       = lazy(() => import('./components/FiberWorks/FiberWorks')
 const FlowerDecoration = lazy(() => import('./components/FlowerDecoration/FlowerDecoration'))
 const Services         = lazy(() => import('./components/Services/Services'))
 const Gallery          = lazy(() => import('./components/Gallery/Gallery'))
-const Staff            = lazy(() => import('./components/Staff/Staff'))
 const Testimonials     = lazy(() => import('./components/Testimonials/Testimonials'))
 const Statistics       = lazy(() => import('./components/Statistics/Statistics'))
 const CTA              = lazy(() => import('./components/CTA/CTA'))
@@ -85,12 +84,7 @@ export default function App() {
               <Gallery />
             </Suspense>
 
-            {/* 10 — Staff / Team (cream dark) */}
-            <Suspense fallback={<Fallback h="80vh" bg="#EDE5DC" />}>
-              <Staff />
-            </Suspense>
-
-            {/* 11 — Testimonials (blush) */}
+            {/* 10 — Testimonials (blush) */}
             <Suspense fallback={<Fallback h="60vh" bg="#E8CFC8" />}>
               <Testimonials />
             </Suspense>

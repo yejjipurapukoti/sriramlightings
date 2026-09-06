@@ -106,7 +106,7 @@ function Particles({ count = 100 }) {
     const t = clock.getElapsedTime()
     const pos = m.current.geometry.attributes.position.array
     for (let i = 0; i < count; i++) {
-      pos[i * 3 + 1] += spd[i] * 0.003
+      pos[i * 3 + 1] += speeds[i] * 0.003
       pos[i * 3]     += Math.sin(t * 0.25 + i) * 0.001
       if (pos[i * 3 + 1] > 7) pos[i * 3 + 1] = -7
     }

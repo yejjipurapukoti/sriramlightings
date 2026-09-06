@@ -1,0 +1,1 @@
+import{r as e}from"./vendor-react-CFM6CdCM.js";function l(o={}){const t=e.useRef(null),[c,i]=e.useState(!1),[u,f]=e.useState(!1);return e.useEffect(()=>{const s=t.current;if(!s)return;const r=new IntersectionObserver(([n])=>{i(n.isIntersecting),n.isIntersecting&&f(!0)},{threshold:.1,...o});return r.observe(s),()=>r.disconnect()},[]),{ref:t,inView:c,hasEntered:u}}export{l as u};
